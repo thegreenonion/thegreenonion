@@ -1,7 +1,7 @@
 ### Hi there 👋
 
 - 🇩🇪 Location: Germany
-- 🔭 Currently working on a library management system using php/html/sql
+- 🔭 Currently working on my bachelors degree
 - 😄 Pronouns: He/Him
 - 📫 How to reach me: greenoniondev@gmx-topmail.de
 - ⚡ Interests: Everything AI, C#, Encryption
